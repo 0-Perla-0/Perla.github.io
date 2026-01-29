@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Perla Esmeralda Cerpa Rodríguez</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background: #f0f0f0;
+            padding: 0;
+        }
+
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 20px auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            display: grid;
+            grid-template-columns: 240px 1fr;
+        }
+
+        /* Columna izquierda - beige/rosa */
+        .left-column {
+            background: #f5e8e4;
+            padding: 50px 30px;
+        }
+
+        .section-title {
+            font-weight: 700;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 18px;
+            margin-top: 30px;
+            color: #000;
+        }
+
+        .section-title:first-child {
+            margin-top: 0;
+        }
+
+        .habilidades-list {
+            list-style: none;
+        }
+
+        .habilidades-list li {
+            font-size: 10px;
+            line-height: 1.8;
+            margin-bottom: 10px;
+            padding-left: 12px;
+            position: relative;
+            color: #333;
+        }
+
+        .habilidades-list li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .project-block {
+            margin-bottom: 22px;
+        }
+
+        .project-title {
+            font-size: 10px;
+            font-weight: 700;
+            line-height: 1.5;
+            margin-bottom: 10px;
+            color: #000;
+        }
+
+        .project-desc {
+            font-size: 9.5px;
+            line-height: 1.6;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        .project-tech {
+            font-size: 9px;
+            line-height: 1.5;
+            color: #555;
+            font-style: italic;
+        }
+
+        /* Columna derecha - blanca */
+        .right-column {
+            background: white;
+            padding: 50px 40px 50px 50px;
+            position: relative;
+        }
+
+        .header {
+            display: grid;
+            grid-template-columns: 150px 1fr;
+            gap: 30px;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .photo-container {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid #f5e8e4;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .header-text {
+            text-align: left;
+        }
+
+        .name {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            font-weight: 400;
+            line-height: 1.1;
+            margin-bottom: 10px;
+            color: #000;
+        }
+
+        .job-title {
+            font-size: 13px;
+            font-weight: 400;
+            color: #666;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            font-size: 10px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .profile-section {
+            background: white;
+            padding: 20px;
+            border: 1px solid #e8e8e8;
+            border-radius: 4px;
+            margin-bottom: 30px;
+        }
+
+        .profile-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+            font-style: italic;
+            color: #8b6b7d;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #e0d0d8;
+            padding-bottom: 8px;
+        }
+
+        .profile-text {
+            font-size: 11px;
+            line-height: 1.8;
+            text-align: justify;
+            margin-bottom: 12px;
+            color: #333;
+        }
+
+        .right-section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+            font-style: italic;
+            color: #8b6b7d;
+            margin-bottom: 20px;
+            margin-top: 30px;
+            border-bottom: 1px solid #e0d0d8;
+            padding-bottom: 8px;
+        }
+
+        .education-block {
+            margin-bottom: 20px;
+        }
+
+        .education-title {
+            font-size: 11px;
+            font-weight: 700;
+            margin-bottom: 6px;
+            color: #333;
+        }
+
+        .education-desc {
+            font-size: 10px;
+            line-height: 1.7;
+            color: #555;
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+
+        .skill-column h4 {
+            font-weight: 700;
+            font-size: 11px;
+            color: #8b6b7d;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .skill-list {
+            list-style: none;
+        }
+
+        .skill-list li {
+            font-size: 10px;
+            line-height: 1.8;
+            margin-bottom: 8px;
+            padding-left: 12px;
+            position: relative;
+            color: #333;
+        }
+
+        .skill-list li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+            font-size: 10px;
+        }
+
+        th {
+            background-color: #8b6b7d;
+            color: white;
+            font-weight: 600;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        footer {
+            background: #f0dfe8;
+            padding: 20px;
+            margin-top: 30px;
+            text-align: center;
+            border-radius: 4px;
+        }
+
+        footer p {
+            font-size: 9px;
+            line-height: 1.6;
+            color: #333;
+            margin: 3px 0;
+        }
+
+        @media print {
+            body {
+                margin: 0;
+                padding: 0;
+            }
+            .page {
+                margin: 0;
+                box-shadow: none;
+                width: 210mm;
+                height: 297mm;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- Columna izquierda -->
+        <div class="left-column">
+            <h2 class="section-title">HABILIDADES</h2>
+            <ul class="habilidades-list">
+                <li>Desarrollo web (HTML, CSS, JavaScript, frameworks)</li>
+                <li>Programación en Python, C y C++</li>
+                <li>Análisis de datos y Machine Learning</li>
+                <li>Redes y seguridad informática</li>
+                <li>Bases de datos (MySQL, SQLite)</li>
+                <li>Trabajo en equipo</li>
+                <li>Resolución de problemas</li>
+                <li>Aprendizaje autónomo</li>
+            </ul>
+
+            <h2 class="section-title">PROYECTOS DESTACADOS</h2>
+            
+            <div class="project-block">
+                <div class="project-title">Aplicación Web de Optimización de Rutas</div>
+                <div class="project-desc">
+                    Desarrollo de una aplicación web que analiza y optimiza rutas mediante mapas de Google y lectura de códigos QR. Implementación de almacenamiento en formato JSON.
+                </div>
+                <div class="project-tech">Tecnologías: HTML, CSS, JavaScript, Python, JSON, APIs.</div>
+            </div>
+
+            <div class="project-block">
+                <div class="project-title">Carro Robot Autónomo con Arduino</div>
+                <div class="project-desc">
+                    Vehículo robótico capaz de detectar y esquivar obstáculos utilizando sensores ultrasónicos. Programación en C++.
+                </div>
+                <div class="project-tech">Tecnologías: Arduino, C++, sensores ultrasónicos.</div>
+            </div>
+
+            <div class="project-block">
+                <div class="project-title">Videojuego 2D</div>
+                <div class="project-desc">
+                    Diseño y programación de un videojuego 2D con niveles, animaciones y detección de colisiones.
+                </div>
+                <div class="project-tech">Tecnologías: Unity, C#, diseño de sprites.</div>
+            </div>
+        </div>
+
+        <div class="right-column">
+            <div class="header">
+                <div class="photo-container">
+                    <img src="Perla.jpg" alt="Perla Esmeralda Cerpa Rodríguez">
+                </div>
+                <div class="header-text">
+                    <h1 class="name">Perla Esmeralda<br>Cerpa<br>Rodríguez</h1>
+                    <p class="job-title">Ingeniera Informática</p>
+                    <div class="contact-info">
+                        <p><strong>Email:</strong> perla.cerpa@alumnos.udg.mx</p>
+                        <p><strong>Teléfono:</strong> 3329192239</p>
+                        <p><strong>Ubicación:</strong> Guadalajara, Jalisco</p>
+                    </div>
+                </div>
+            </div>
+
+            <section class="profile-section">
+                <h2 class="profile-title">Perfil Profesional</h2>
+                <p class="profile-text">
+                    Soy estudiante de Ingeniería Informática con experiencia en el desarrollo de aplicaciones y páginas web, creación de videojuegos, análisis de datos y proyectos de machine learning. He trabajado con distintas tecnologías enfocadas en la programación, redes y soluciones digitales innovadoras.
+                </p>
+                <p class="profile-text">
+                    Me considero una persona analítica, creativa y con gran capacidad para aprender, adaptarme y trabajar en equipo. Busco seguir creciendo profesionalmente y aportar mis conocimientos en proyectos que integren tecnología, innovación y mejora continua.
+                </p>
+            </section>
+
+            <h2 class="right-section-title">Educación</h2>
+            <article class="education-block">
+                <p class="education-title">Ingeniería Informática</p>
+                <p class="education-desc"><strong>Universidad de Guadalajara</strong></p>
+                <p class="education-desc">7° semestre</p>
+            </article>
+
+            <h2 class="right-section-title">Idiomas</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Idioma</th>
+                        <th>Nivel</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Español</td>
+                        <td>Nativo</td>
+                    </tr>
+                    <tr>
+                        <td>Inglés</td>
+                        <td>Intermedio</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <footer>
+                <p><strong>Currículum Vitae elaborado en HTML - Actividad en clase pero terminada en casa</strong></p>
+                <p>© 2026 Perla Esmeralda Cerpa Rodriguez</p>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
